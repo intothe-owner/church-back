@@ -18,6 +18,8 @@ const corsOptions: cors.CorsOptions = {
  origin: [
     'http://localhost:3000',
     'http://localhost:5173',
+    'http://scjbumil.co.kr',
+    'http://www.scjbumil.co.kr',
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
